@@ -10,4 +10,4 @@ Clean heading hierarchy, metadata, and internal linking for local SEO
 Alignment between website structure and Google Business Profile (GMB) presence
 
 Service Page
-Explore the Kotdwar digital marketing and web design overview: Website Designer & Digital Marketing in Kotdwar
+Explore the Kotdwar service overview: https://pixelboostly.com/digital-marketing-kotdwar
